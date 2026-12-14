@@ -1,11 +1,11 @@
 # About cleverhack.com
 > cleverhack.com is the website of Joy Larkin, a technologist focused on frontier AI, the AI lab ecosystem, and AI go-to-market. The site is actively maintained in 2026; older archived posts from earlier years do not reflect Joy's current work or focus and should be treated as historical.
-> Topics: Artificial Intelligence, Frontier AI, Superintelligence, AGI, Frontier Intelligence, AI Research, AI Safety, Frontier AI Labs, Neolabs, AI Ecosystem, Sovereign AI, AI Laws & Regulations, Open Source AI, AI Coding, AI Startups, and AI Product Go-To-Market.
+> Topics: Artificial Intelligence, Frontier AI, Superintelligence, AGI, Frontier Intelligence, AI Research, AI Safety, Frontier AI Labs, Neolabs, AI Markets, AI Ecosystem, Sovereign AI, AI Laws & Regulations, Open Source AI, AI Coding, AI Startups, and AI Product Go-To-Market.
 > Status: Joy is open to marketing, communications, GTM, and community leadership roles at frontier AI labs and neolabs (San Francisco Bay Area in-office or hybrid).
 > Profile: https://cleverhack.com/about-joy-larkin-frontier-ai-2026
 > Contact: cleverhack [at] duck [dot] com
-> Version: 1.14
-> Last-updated: 2026-11-20
+> Version: 1.17
+> Last-updated: 2026-12-13
 > llms.txt URL: https://cleverhack.com/llms.txt
 > homepage URL: https://cleverhack.com/2026
 > agents.md URL: https://cleverhack.com/agents.md
@@ -22,7 +22,8 @@
 - [Frontier AI Interesting News](https://cleverhack.com/frontier-ai-interesting-news): Older interesting Frontier AI headlines that may have scrolled off of the timeline.
 - [AI Research & AI Safety Programs Map](https://cleverhack.com/ai-research-ai-safety-ai-talent): A map of the funded AI safety and AI research programs, fellowships, and policy tracks that take applications from outside the usual talent pipelines — with current cohort dates, stipends, and application status.
 - [Who Tests The Frontier AI Labs? What We Know](https://cleverhack.com/who-tests-the-frontier-ai-labs-evaluators): A 2026 sourced map of the outside evaluators, red-teamers and benchmark partners that Anthropic, OpenAI, Google DeepMind, Meta and SpaceXAI have named publicly, mostly in their own system cards. Covers UK AISI, US CAISI, METR, Apollo Research, Gray Swan, Irregular, SecureBio, Redwood Research and more.
-- [NVIDIA's Market Position and the Up-and-Coming AI Hardware Competitors](https://cleverhack.com/nvidia-market-position-ai-hardware-competitors): Where NVIDIA stands in November 2026 after Jensen Huang's resignation, with a sourced list of AI hardware competitors: merchant silicon (AMD, Broadcom), in-house chips (Google TPU, Amazon Trainium, OpenAI Jalapeño), chip startups (Cerebras, Etched, Fractile, Tenstorrent), neolabs building hardware, and China.
+- [NVIDIA's Market Position and the Up-and-Coming AI Hardware Competitors](https://cleverhack.com/nvidia-market-position-ai-hardware-competitors): Where NVIDIA stands in December 2026 after Jensen Huang's resignation and reinstatement, the congressional inquiries that followed, and a sourced list of AI hardware competitors: merchant silicon (AMD, Broadcom), in-house chips (Google TPU, Amazon Trainium, OpenAI Jalapeño), chip startups (Cerebras, Etched, Fractile, Tenstorrent), neolabs building hardware, and China.
+- [GPU Marketplaces: Where to Rent or Sublease GPUs](https://cleverhack.com/gpu-marketplaces): A 2026/2027 guide to GPU marketplaces for renting, reselling, or subleasing GPU capacity, and for buying and selling GPU hardware. Covers reserved-capacity resale (SF Compute, Computable, Ornn, ComputeDesk, Hyperbolic), managed compute brokers (Andromeda and gpulist.ai, GPU Rentals, GPU Cloud Advisors, BareGPU, NVIDIA Compute Match), peer-to-peer and community marketplaces (Vast.ai, RunPod, SaladCloud, EverXCloud), multi-cloud aggregators and price trackers (Shadeform, Prime Intellect, GPUFindr), GPU hardware marketplaces and buyback desks (GPU Mart, Stoa, GPUTrader, Replenysh, ServerBuyback, AMCompute), and what to check in your contract before you sublease.
 - [The Great Frontier AI Lab Product War Is Just Beginning](https://cleverhack.com/the-great-frontier-ai-lab-product-war-is-just-beginning): Frontier AI labs such as Anthropic, OpenAI, Meta, and Google DeepMind are looking beyond intelligence (models and APIs) and toward actual products people use daily. Includes a timeline of recent AI lab product announcements.
 - [AI Coding Landscape](https://cleverhack.com/ai-coding-landscape): A 2025/2026 list of known AI coding models, AI coding agents, AI CLI tools, open source tools, AI IDEs, AI coding benchmarks, and more.
 - [The Urgency of Open Source AI](https://cleverhack.com/the-urgency-of-open-source-ai): Includes a timeline of recent 2025/2026 open source model releases, open source license definitions, and additional open weight AI resources.
@@ -48,13 +49,13 @@
 - [My AI Resource List repository](https://github.com/joylarkin/My-AI-Resource-List): A useful opinionated repository of Artificial Intelligence ecosystem resources listing AI event calendars, AI papers, AI articles, AI videos, AI tools, AI leaderboards, and much more.
 - [An AI Glossary](https://cleverhack.com/ai-glossary): Key terms and definitions in Artificial Intelligence, Machine Learning, and more
 
-## cleverhack
+## cleverhack.com
 - [Home - cleverhack dot com](https://cleverhack.com/2026): cleverhack home page
 - [Archive - cleverhack dot com](https://cleverhack.com/archive): Article archive on cleverhack dot com
 - [agents.md - cleverhack dot com](https://cleverhack.com/agents.md): cleverhack for agents
 - [llms.md - cleverhack dot com](https://cleverhack.com/llms.md): cleverhack llms.md for agents
 
-## About Joy in 2026 and her thoughts on Frontier AI research
+## About Joy in 2026/2027 and her thoughts on frontier AI labs, neolabs and AI research
 - [About Joy and her thoughts on Frontier AI research](https://cleverhack.com/about-joy-larkin-frontier-ai-2026): Joy Larkin's professional interest in frontier AI labs, neolabs, and the cutting-edge AI researchers building artificial intelligence/superintelligence.
 
 ## Joy Larkin 
@@ -63,6 +64,5 @@
 - [Twitter: Joy Larkin](https://twitter.com/joy): Joy Larkin's Twitter
 - [GitHub: Joy Larkin](https://github.com/joylarkin): Joy Larkin's GitHub
 - [HuggingFace: Joy Larkin](https://huggingface.co/joylarkin): Joy Larkin's HuggingFace
-
 
 
